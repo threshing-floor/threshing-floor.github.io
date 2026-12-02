@@ -1,0 +1,547 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Threshing Floor | Where the Chaff Is Removed and the Grain Is Kept</title>
+<meta name="description" content="Threshing Floor is a Christian ministry dedicated to helping people let go of what holds them back, hold on to what is valuable, and become a dwelling place for God's presence.">
+<meta name="theme-color" content="#0b0806">
+<meta property="og:title" content="Threshing Floor">
+<meta property="og:description" content="Where the chaff is removed, the grain is kept, and ordinary ground becomes holy ground.">
+<meta property="og:image" content="assets/floor-scene.jpg">
+<link rel="icon" href="assets/logo-gold.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three/three.module.js",
+  "three/addons/": "./vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<div class="curtain" aria-hidden="true">
+  <svg viewBox="280 270 440 460"><path class="c-stroke" pathLength="1" d="M698 575L698 425L629.9 425L663.95 366.03L534.05 291.03L500 350L465.95 291.03L336.05 366.03L370.1 425L302 425L302 575L370.1 575L336.05 633.97L465.95 708.97L500 650L534.05 708.97L663.95 633.97L629.9 575Z"/></svg>
+  <div class="c-label">Threshing Floor</div>
+</div>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Threshing Floor, home">
+    <img src="assets/logo-gold.svg" alt="" width="38" height="38">
+    <span>Threshing<br>Floor</span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="#ministries">Ministries</a>
+    <a href="support.html">Support</a>
+    <a href="#visit">Visit</a>
+    <a class="btn btn-gold" href="#visit">Plan a Visit</a>
+  </nav>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<div class="menu" id="menu">
+  <a class="m-link" href="index.html"><small>01</small>Home</a>
+  <a class="m-link" href="about.html"><small>02</small>About</a>
+  <a class="m-link" href="#ministries"><small>03</small>Ministries</a>
+  <a class="m-link" href="support.html"><small>04</small>Support</a>
+  <a class="m-link" href="#visit"><small>05</small>Visit</a>
+  <div class="btn-row"><a class="btn btn-gold" href="#visit">Plan a Visit</a><a class="btn" href="support.html#give">Give</a></div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero-fallback" src="assets/emblem-front.png" alt="" width="900" height="900">
+  <div class="hero-canvas" data-model="assets/emblem.json" aria-hidden="true"></div>
+  <div class="shafts" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+
+  <div class="hero-inner wrap">
+    <div class="hero-top">
+      <span class="eyebrow" data-reveal>Welcome to</span>
+      <div class="hero-meta" data-reveal style="--d:.2s">Matthew 3 : 12<br>2 Chronicles 3 : 1</div>
+    </div>
+    <h1 id="hero-title" class="display">
+      <span class="row"><span>Threshing</span></span>
+      <span class="row"><span class="gold-text">Floor</span></span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-tag split">Where the chaff is removed, the grain is kept, and ordinary ground becomes <em>holy ground.</em></p>
+      <div>
+        <blockquote class="hero-verse" data-reveal style="--d:.3s">
+          “Whose fan is in his hand, and he will throughly purge his floor.”
+          <cite class="ref">Matthew 3:12</cite>
+        </blockquote>
+        <div class="btn-row" data-reveal style="--d:.45s; margin-top:22px">
+          <a class="btn btn-gold" href="#visit">Plan a Visit
+            <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+          <a class="btn" href="about.html">Our Story</a>
+        </div>
+      </div>
+      <div class="cue-col">
+        <span class="winnow-hint"><i></i>Click anywhere<br>to send the wind</span>
+        <div class="scroll-cue" aria-hidden="true"><span class="bar"></span>Scroll</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WELCOME ============ -->
+<section class="section welcome" id="welcome" aria-labelledby="welcome-title">
+  <div class="welcome-light" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="welcome-top">
+      <div>
+        <span class="eyebrow" data-reveal>You made it</span>
+        <h2 id="welcome-title" class="display welcome-title split">Welcome <em class="gold-text">Home</em></h2>
+      </div>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="badge-circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#badge-circle" textLength="486" lengthAdjust="spacing">WELCOME HOME · COME AS YOU ARE · THRESHING FLOOR ·</textPath></text>
+        </svg>
+        <img src="assets/emblem-front.png" alt="">
+      </div>
+    </div>
+
+    <div class="welcome-body">
+      <p class="body-lg lit" data-gold="removes,worthless,keeps,precious,presence">At Threshing Floor, we believe God is still at work in people's lives today. He removes what is worthless, keeps what is precious, and turns ordinary lives into places where His presence lives.</p>
+    </div>
+
+    <div class="seasons-head">
+      <p class="seasons-intro" data-reveal>Wherever you are in your journey, <em>you are welcome here.</em></p>
+      <a class="link-arrow" href="about.html" data-reveal>Learn More About Us
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+    </div>
+
+    <div class="seasons">
+      <a class="season" href="support.html#prayer" data-reveal>
+        <span class="s-num">01</span>
+        <svg class="s-ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 30c6-2 8-8 14-8s8 6 14 6 8-4 8-4M6 38c6-2 8-6 14-6s8 4 14 4 8-3 8-3"/><path d="M24 6v10M19 11l5 5 5-5"/></svg>
+        <span class="s-when">If you're in</span>
+        <h3>A season of shaking</h3>
+        <p>When everything feels sifted, you don't have to stand alone. We'll pray with you and walk alongside you.</p>
+        <span class="s-foot"><span class="ref">Luke 22:32</span><span class="s-go">Ask for prayer <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span></span>
+      </a>
+      <a class="season" href="#letgo" data-reveal style="--d:.1s">
+        <span class="s-num">02</span>
+        <svg class="s-ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M24 42V20M24 20c-4 0-7-4-7-8 4 0 7 4 7 8Zm0 0c4 0 7-4 7-8-4 0-7 4-7 8ZM24 30c-5 0-9-4-9-8 5 0 9 4 9 8Zm0 0c5 0 9-4 9-8-5 0-9 4-9 8Z"/><path d="M8 42h32"/></svg>
+        <span class="s-when">If you're</span>
+        <h3>Starting over</h3>
+        <p>Leave the chaff on the floor and begin again with what is precious. God restores what was lost.</p>
+        <span class="s-foot"><span class="ref">Joel 2:25</span><span class="s-go">Let it go <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span></span>
+      </a>
+      <a class="season" href="#ministries" data-reveal style="--d:.2s">
+        <span class="s-num">03</span>
+        <svg class="s-ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 40h32M12 40V22M36 40V22M20 40V22M28 40V22M6 22h36L24 8 6 22Z"/></svg>
+        <span class="s-when">If you're looking for</span>
+        <h3>A place to grow</h3>
+        <p>Find a family, a ministry and a team where you can grow in faith and strengthen others.</p>
+        <span class="s-foot"><span class="ref">2 Peter 3:18</span><span class="s-go">Find your place <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OUR NAME ============ -->
+<section class="section name-sec" id="name">
+  <div class="wrap name-grid">
+    <figure class="render-frame" data-reveal="clip" style="margin:0">
+      <img src="assets/floor-scene.jpg" alt="The gold Threshing Floor emblem lying on a stone floor, scattered with grain, in a shaft of light" data-parallax="8" loading="lazy" width="1600" height="900">
+      <figcaption><span>The floor, after the wind</span><span>Rendered in Blender</span></figcaption>
+    </figure>
+    <div>
+      <span class="eyebrow" data-reveal>Our Name</span>
+      <h2 class="display h-lg split" style="margin:22px 0 26px">Why “<em>Threshing</em> Floor”?</h2>
+      <p class="lead" data-reveal>In Bible times, the threshing floor was where harvested grain was separated from the chaff. The wind carried the chaff away, and the valuable grain stayed.</p>
+      <p class="lead" data-reveal>It was also on a threshing floor that King David built an altar and the plague on Israel stopped. That same threshing floor later became the site of Solomon's temple <span class="ref" style="letter-spacing:.14em">(2 Chronicles 3:1)</span>.</p>
+      <div class="truths">
+        <div class="truth" data-reveal>
+          <span class="n">i.</span>
+          <div><h3>The wind and the floor</h3><p>God removes what does not belong and keeps what is valuable.</p></div>
+        </div>
+        <div class="truth" data-reveal style="--d:.1s">
+          <span class="n">ii.</span>
+          <div><h3>The field and the temple</h3><p>He turns an ordinary field into a place of His presence.</p></div>
+        </div>
+      </div>
+      <a class="link-arrow" href="about.html#meaning" style="margin-top:30px" data-reveal>Read the Meaning of Our Name
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISION / MISSION ============ -->
+<section class="section-tight">
+  <div class="wrap">
+    <div class="vm">
+      <div data-reveal>
+        <div class="k"><span class="eyebrow">Our Vision</span><span>01</span></div>
+        <p>To see lives purified, restored and transformed into <em class="gold-text">dwelling places</em> of God's presence.</p>
+      </div>
+      <div data-reveal style="--d:.15s">
+        <div class="k"><span class="eyebrow">Our Mission</span><span>02</span></div>
+        <p>To lead people to Christ, help them let go of the chaff and hold on to the grain, build altars of true worship, and equip them to <em>strengthen others.</em></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="journey" id="journey" aria-labelledby="journey-title">
+  <div class="journey-head wrap">
+    <div class="grid-12">
+      <div>
+        <span class="eyebrow" data-reveal>The Journey</span>
+        <h2 id="journey-title" class="display h-lg split" style="margin-top:22px">From Field <em>to Temple</em></h2>
+      </div>
+      <p class="lead" data-reveal>Our name describes a journey we believe God takes every life through.</p>
+    </div>
+  </div>
+  <div class="journey-pin">
+    <div class="journey-track">
+      <article class="step" data-i="1">
+        <span class="num">01</span>
+        <div><h3>The Field</h3><p>Everyone starts as ordinary ground with potential that God sees.</p><span class="ref">2 Samuel 24:18</span></div>
+      </article>
+      <article class="step" data-i="2">
+        <span class="num">02</span>
+        <div><h3>The Floor</h3><p>God separates the chaff from the grain and removes what does not belong.</p><span class="ref">Matthew 3:12</span></div>
+      </article>
+      <article class="step" data-i="3">
+        <span class="num">03</span>
+        <div><h3>The Sifting</h3><p>In seasons of shaking, Christ intercedes so that faith does not fail.</p><span class="ref">Luke 22:31–32</span></div>
+      </article>
+      <article class="step" data-i="4">
+        <span class="num">04</span>
+        <div><h3>The Altar</h3><p>True worship and surrender that costs something.</p><span class="ref">2 Samuel 24:24–25</span></div>
+      </article>
+      <article class="step" data-i="5">
+        <span class="num">05</span>
+        <div><h3>The Temple</h3><p>A life that becomes a dwelling place for God's presence.</p><span class="ref">2 Chronicles 3:1</span></div>
+      </article>
+      <div class="step-end">
+        <span class="eyebrow" style="margin-bottom:22px">And God promises a harvest</span>
+        <blockquote>“The floors shall be full of <em class="gold-text">wheat.</em>”</blockquote>
+        <span class="ref" style="margin-top:18px">Joel 2:24</span>
+      </div>
+    </div>
+    <div class="journey-progress" aria-hidden="true"><span></span></div>
+    <div class="journey-labels" aria-hidden="true"><span>Field</span><span>Floor</span><span>Sifting</span><span>Altar</span><span>Temple</span></div>
+  </div>
+</section>
+
+<!-- ============ LET IT GO (winnowing interaction) ============ -->
+<section class="section letgo" id="letgo" aria-labelledby="letgo-title">
+  <div class="letgo-glow" aria-hidden="true"></div>
+  <div class="wrap letgo-inner">
+    <span class="eyebrow center" data-reveal>The Winnowing</span>
+    <h2 id="letgo-title" class="display h-lg split">What do you need to <em class="gold-text">let go of?</em></h2>
+    <p class="lead" data-reveal>Type it below and release it into the wind. Nothing is saved or sent. This is between you and God.</p>
+
+    <form class="letgo-form" data-reveal autocomplete="off">
+      <label class="sr-only" for="letgo-input">What do you want to let go of?</label>
+      <div class="letgo-field">
+        <input id="letgo-input" maxlength="48" placeholder="Fear, shame, bitterness…" spellcheck="false">
+        <div class="letgo-chars" aria-hidden="true"></div>
+      </div>
+      <button class="btn btn-gold" type="submit">Release to the wind
+        <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></button>
+    </form>
+
+    <div class="letgo-after" aria-live="polite" hidden>
+      <p class="letgo-msg">It's gone with the wind. <em>Now hold on to what remains.</em></p>
+      <div class="grain-words" aria-hidden="true"><span>Faith</span><span>Hope</span><span>Charity</span></div>
+      <blockquote class="letgo-verse">“Forgetting those things which are behind, and reaching forth unto those things which are before.” <cite class="ref">Philippians 3:13</cite></blockquote>
+      <div class="btn-row" style="justify-content:center">
+        <button class="btn" type="button" data-letgo-reset>Release something else</button>
+        <a class="btn btn-gold" href="support.html#prayer">Ask us to pray with you</a>
+      </div>
+    </div>
+  </div>
+  <div class="letgo-chaff" aria-hidden="true"></div>
+</section>
+
+<!-- ============ VALUES ============ -->
+<section class="section" id="values">
+  <div class="wrap">
+    <span class="eyebrow" data-reveal>What We Value</span>
+    <h2 class="display h-lg split" style="margin-top:22px; max-width:14ch">Six things we <em>hold on to</em></h2>
+    <div class="values-grid">
+      <article class="value" data-reveal>
+        <span class="idx">01</span>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M22 4c5 7 10 11 10 19a10 10 0 0 1-20 0c0-5 3-8 5-11 1 4 3 6 5 6-2-5-2-9 0-14Z"/><path d="M22 40v-8"/></svg>
+        <h3>Purity</h3><p>We welcome God's work of removing sin, pride and anything that does not belong.</p><span class="ref">Matthew 3:12</span>
+      </article>
+      <article class="value" data-reveal style="--d:.08s">
+        <span class="idx">02</span>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M22 40V18M22 18c0-6-4-10-8-12M22 18c0-6 4-10 8-12M14 40c0-8 3-12 8-14M30 40c0-8-3-12-8-14"/><circle cx="22" cy="8" r="2"/></svg>
+        <h3>Prayer</h3><p>We stand in prayer for one another, as Christ prayed that Peter's faith would not fail.</p><span class="ref">Luke 22:32</span>
+      </article>
+      <article class="value" data-reveal style="--d:.16s">
+        <span class="idx">03</span>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 40h32M9 40V28h26v12M7 28h30M22 24c-3-3-4-6-1-10 1 2 3 3 4 3-1-3 0-5 1-7 2 4 3 7 0 14"/></svg>
+        <h3>Costly Worship</h3><p>We give God our best, not what costs us nothing.</p><span class="ref">2 Samuel 24:24</span>
+      </article>
+      <article class="value" data-reveal>
+        <span class="idx">04</span>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 40h32M9 40V20M35 40V20M15 40V20M29 40V20M5 20h34L22 6 5 20ZM22 40v-9"/></svg>
+        <h3>God's Presence</h3><p>We want to be a dwelling place for the glory of God.</p><span class="ref">2 Chronicles 3:1; 7:1</span>
+      </article>
+      <article class="value" data-reveal style="--d:.08s">
+        <span class="idx">05</span>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M22 40V12M22 12c-3 0-5-3-5-6 3 0 5 3 5 6Zm0 0c3 0 5-3 5-6-3 0-5 3-5 6ZM22 20c-4 0-7-3-7-6 4 0 7 3 7 6Zm0 0c4 0 7-3 7-6-4 0-7 3-7 6ZM22 28c-4 0-7-3-7-6 4 0 7 3 7 6Zm0 0c4 0 7-3 7-6-4 0-7 3-7 6Z"/></svg>
+        <h3>Restoration</h3><p>We believe God restores what was lost and fills empty floors again.</p><span class="ref">Joel 2:24–25</span>
+      </article>
+      <article class="value" data-reveal style="--d:.16s">
+        <span class="idx">06</span>
+        <svg class="ico" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="15" cy="12" r="4"/><circle cx="30" cy="16" r="3.5"/><path d="M7 38c0-8 3-14 8-14s8 6 8 14M23 38c1-6 3-12 7-12s6 5 7 12M20 26l5-3"/></svg>
+        <h3>Discipleship</h3><p>We grow so that we can strengthen others.</p><span class="ref">Luke 22:32</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MINISTRIES ============ -->
+<section class="section" id="ministries" style="padding-top:0">
+  <div class="wrap">
+    <div class="min-head">
+      <div>
+        <span class="eyebrow" data-reveal>Our Ministries</span>
+        <h2 class="display h-lg split" style="margin-top:22px">Places to <em>serve &amp; grow</em></h2>
+      </div>
+      <p class="lead" data-reveal style="max-width:36ch">Each ministry carries part of the floor's story, from prayer at the altar to the harvest outside our walls.</p>
+    </div>
+    <div class="min-list">
+      <a class="min-row" href="#follow" data-reveal>
+        <span class="i">01</span>
+        <h3>The Altar<small>Prayer Ministry</small></h3>
+        <p class="min-note">Check our social media handles to stay updated</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span>
+        <span class="sr-only">See our social media handles</span>
+      </a>
+      <a class="min-row" href="#follow" data-reveal>
+        <span class="i">02</span>
+        <h3>The Winnowing<small>Bible Study &amp; Teaching</small></h3>
+        <p class="min-note">Check our social media handles to stay updated</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span>
+        <span class="sr-only">See our social media handles</span>
+      </a>
+      <a class="min-row" href="#follow" data-reveal>
+        <span class="i">03</span>
+        <h3>The Harvest<small>Outreach &amp; Evangelism</small></h3>
+        <p class="min-note">Check our social media handles to stay updated</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span>
+        <span class="sr-only">See our social media handles</span>
+      </a>
+      <a class="min-row" href="#follow" data-reveal>
+        <span class="i">04</span>
+        <h3>Young Grain<small>Youth &amp; Children</small></h3>
+        <p class="min-note">Check our social media handles to stay updated</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span>
+        <span class="sr-only">See our social media handles</span>
+      </a>
+      <a class="min-row" href="#follow" data-reveal>
+        <span class="i">05</span>
+        <h3>Strengthen the Brethren<small>Discipleship &amp; Care</small></h3>
+        <p class="min-note">Check our social media handles to stay updated</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></span>
+        <span class="sr-only">See our social media handles</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SUPPORT ============ -->
+<section class="section support-sec" id="support">
+  <div class="wrap">
+    <span class="eyebrow" data-reveal>Support</span>
+    <h2 class="display h-lg split" style="margin-top:22px; max-width:16ch">Carry, and <em>be carried.</em></h2>
+    <p class="lead" data-reveal style="margin-top:22px">“Bear ye one another's burdens, and so fulfil the law of Christ.” <span class="ref">Galatians 6:2</span></p>
+    <div class="support-split">
+      <article class="s-card" data-reveal>
+        <span class="eyebrow">Find Support</span>
+        <h3>In a season of <em>shaking?</em></h3>
+        <p>You don't have to walk through it alone. Our leaders and prayer team are here to pray with you, listen, and walk alongside you.</p>
+        <ul class="s-list">
+          <li><span>Prayer requests</span><span>Prayed over within the week</span></li>
+          <li><span>Care &amp; counsel from our leaders</span><span>By appointment</span></li>
+          <li><span>Hospital &amp; home visits</span><span>On request</span></li>
+        </ul>
+        <div class="btn-row"><a class="btn btn-gold" href="support.html#prayer">Send a Prayer Request</a><a class="btn" href="support.html#care">Care &amp; Counsel</a></div>
+      </article>
+      <article class="s-card alt" data-reveal style="--d:.12s">
+        <span class="eyebrow">Support the Work</span>
+        <h3>Keep the floor <em>full of wheat</em></h3>
+        <p>Your giving, prayer and time keep the doors open, the altar burning and the harvest growing.</p>
+        <ul class="s-list">
+          <li><span>Give by bank transfer</span><span>UBA · Tithes, offerings, missions</span></li>
+          <li><span>Support with prayer</span><span>Prayer points &amp; a weekly prayer day</span></li>
+          <li><span>Serve on a team</span><span>Worship, welcome, youth, outreach</span></li>
+        </ul>
+        <div class="btn-row"><a class="btn btn-gold" href="support.html#give">Give</a><a class="btn" href="support.html#pray">Pray with Us</a><a class="btn" href="support.html#serve">Volunteer</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOIN US ============ -->
+<section class="section" id="visit">
+  <div class="wrap join-grid">
+    <div>
+      <span class="eyebrow" data-reveal>Join Us</span>
+      <h2 class="display h-lg split" style="margin:22px 0 24px">Come to <em>the floor</em></h2>
+      <p class="lead" data-reveal>Come as you are. Bring your questions and your hopes. We would love to welcome you in person or online.</p>
+      <div class="btn-row" data-reveal style="margin-top:30px">
+        <a class="btn btn-gold" href="tel:+2347075019321">Call Us
+          <svg class="arr" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 8h13M9 3l5 5-5 5"/></svg></a>
+        <a class="btn" href="https://www.youtube.com/@threshingfloor01" target="_blank" rel="noopener">Watch Online</a>
+      </div>
+    </div>
+    <div>
+      <p class="socials-intro" id="follow" data-reveal><span class="ref">What's next</span>Follow our social media handles to see our next services, activities and gatherings.</p>
+      <ul class="socials" data-reveal>
+        <li><a href="https://www.facebook.com/share/1KBV2gfzo3/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M14 8h2.5V4.5H14a4 4 0 0 0-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V8.5A.5.5 0 0 1 14 8Z"/></svg>
+          <span class="s-name">Facebook</span><span class="s-handle">Threshing Floor</span><span class="s-go" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.instagram.com/threshingfloor_01" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none"/></svg>
+          <span class="s-name">Instagram</span><span class="s-handle">@threshingfloor_01</span><span class="s-go" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://x.com/TreshingFloor" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 4l16 16M20 4 4 20"/></svg>
+          <span class="s-name">X (Twitter)</span><span class="s-handle">@TreshingFloor</span><span class="s-go" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://www.youtube.com/@threshingfloor01" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.2 5 2.8-5 2.8V9.2Z" fill="currentColor" stroke="none"/></svg>
+          <span class="s-name">YouTube</span><span class="s-handle">@threshingfloor01</span><span class="s-go" aria-hidden="true">↗</span></a></li>
+      </ul>
+      <div class="address-card" data-reveal>
+        <svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 5h5l2 6-3 2a16 16 0 0 0 9 9l2-3 6 2v5a2 2 0 0 1-2 2C15 28 6 19 6 7a2 2 0 0 1 2-2Z"/></svg>
+        <div><span class="ref">Get in touch</span><div style="margin-top:4px"><a href="tel:+2347075019321">+234 707 501 9321</a> · <a href="tel:+2349040269223">+234 904 026 9223</a> · <a href="mailto:threshingfloor01@gmail.com">threshingfloor01@gmail.com</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOBILE APP ============ -->
+<section class="section app-sec" id="app" aria-labelledby="app-title">
+  <div class="wrap app-grid">
+    <div class="app-copy">
+      <span class="eyebrow" data-reveal>Threshing Floor App</span>
+      <h2 id="app-title" class="display h-lg split" style="margin:22px 0 24px">Take the floor <em class="gold-text">with you</em></h2>
+      <p class="lead" data-reveal>Stay close to the floor wherever you are. Pray with us, follow our activities and keep the Word near, all from your phone.</p>
+      <ul class="app-features" data-reveal>
+        <li><span>01</span>Verse for today and devotionals</li>
+        <li><span>02</span>Send prayer requests in seconds</li>
+        <li><span>03</span>Upcoming activities and gatherings</li>
+        <li><span>04</span>Watch and listen to teachings</li>
+      </ul>
+      <!-- Android: direct APK download (GitHub release). iPhone: paste the App Store link into href when live, then remove data-soon. -->
+      <div class="store-row" data-reveal>
+        <a class="store-btn android" href="https://github.com/olabodecovenant15-code/threshing-floor-app/releases/download/v1.0.0/Threshing-Floor.apk" target="_blank" rel="noopener" aria-label="Download the Threshing Floor app for Android (APK, 137 MB)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          <span><small>Download for</small>Android</span>
+        </a>
+        <a class="store-btn" href="#" data-soon data-todo="app-store-link" aria-label="Download on the App Store (coming soon)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.2-.6 2.9-1.4Z"/></svg>
+          <span><small>Download on the</small>App Store</span>
+        </a>
+      </div>
+      <p class="app-note" data-reveal><b>Android:</b> download the file (137 MB), open it and tap <em>Install</em>. If your phone asks, allow "Install unknown apps" for your browser.</p>
+      <p class="app-soon" data-reveal><i></i>iPhone version coming soon. Follow our social media handles to be the first to know.</p>
+    </div>
+
+    <div class="phone-stage" data-reveal aria-hidden="true">
+      <div class="phone-halo"></div>
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="ps-top"><span>9:41</span><span class="ps-dots"><i></i><i></i><i></i></span></div>
+          <div class="ps-head"><img src="assets/logo-gold.svg" alt=""><span>Threshing Floor</span></div>
+          <div class="ps-hero"><img src="assets/emblem-front.png" alt=""><p>Good morning</p><h4>Welcome back to the floor</h4></div>
+          <div class="ps-card"><small>Verse for today</small><p>“When he hath tried me, I shall come forth as gold.”</p><span>Job 23:10</span></div>
+          <div class="ps-row"><div class="ps-tile"><b>Pray</b><span>Send a request</span></div><div class="ps-tile gold"><b>Give</b><span>Support the work</span></div></div>
+          <div class="ps-card thin"><small>What's next</small><p>See our next activity</p><span>→</span></div>
+          <div class="ps-tabs"><i class="on"></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="phone-chip c1"><img src="assets/logo-gold.svg" alt="">Prayer request sent</div>
+      <div class="phone-chip c2">✦ New activity posted</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SCRIPTURE MARQUEE ============ -->
+<section class="marquee" aria-label="Joel 2:24">
+  <p class="sr-only">“And the floors shall be full of wheat, and the fats shall overflow with wine and oil.” Joel 2:24</p>
+  <div class="marquee-track" aria-hidden="true">
+    <span>And the floors shall be <em class="gold-text">full of wheat</em> <img src="assets/logo-gold.svg" alt=""> <span class="o">and the fats shall overflow with wine and oil</span> <img src="assets/logo-gold.svg" alt=""></span>
+    <span>And the floors shall be <em class="gold-text">full of wheat</em> <img src="assets/logo-gold.svg" alt=""> <span class="o">and the fats shall overflow with wine and oil</span> <img src="assets/logo-gold.svg" alt=""></span>
+  </div>
+  <cite class="ref">Joel 2:24</cite>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section cta">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <img class="cta-emblem" src="assets/emblem-angle.png" alt="" data-reveal loading="lazy" width="900" height="900">
+    <h2 class="display h-lg split">There's a place for you <em class="gold-text">on the floor</em></h2>
+    <p class="lead" data-reveal>Whether you're starting out or starting over, we'd love to meet you.</p>
+    <div class="btn-row" data-reveal>
+      <a class="btn btn-gold" href="#visit">Plan a Visit</a>
+      <a class="btn" href="support.html#prayer">Contact Us</a>
+      <a class="btn" href="support.html#give">Give</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="f-brand">
+        <img src="assets/logo-gold.svg" alt="" width="64" height="64">
+        <p>Where the chaff is removed and the grain is kept.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="index.html#ministries">Ministries</a></li><li><a href="#" data-todo="events-page">Events</a></li><li><a href="support.html#give">Give</a></li><li><a href="support.html">Support</a></li><li><a href="index.html#app">Get the App</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+2347075019321">+234 707 501 9321</a></li><li><a href="tel:+2349040269223">+234 904 026 9223</a></li><li><a href="mailto:threshingfloor01@gmail.com">threshingfloor01@gmail.com</a></li></ul>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <ul><li><a href="https://www.facebook.com/share/1KBV2gfzo3/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/threshingfloor_01" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://x.com/TreshingFloor" target="_blank" rel="noopener">X (Twitter)</a></li><li><a href="https://www.youtube.com/@threshingfloor01" target="_blank" rel="noopener">YouTube</a></li></ul>
+      </div>
+    </div>
+    <div class="daily-verse" data-reveal><span class="ref">Verse for today</span><blockquote data-verse>“Whose fan is in his hand, and he will throughly purge his floor, and gather his wheat into the garner.”</blockquote><cite class="ref" data-verse-ref>Matthew 3:12</cite></div>
+    <div class="footer-word" aria-hidden="true">Threshing Floor</div>
+    <div class="footer-base">
+      <span>© <span data-year>2026</span> Threshing Floor. All rights reserved.</span>
+      <span>Scripture quotations are from the King James Version (public domain).</span>
+      <button class="to-top" type="button" data-top aria-label="Back to top"><img src="assets/logo-gold.svg" alt="" width="22" height="22">Back to top</button>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/extras.js"></script>
+<script type="module" src="js/emblem.js"></script>
+</body>
+</html>
